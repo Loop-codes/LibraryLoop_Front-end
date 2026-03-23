@@ -4,7 +4,11 @@ Interface web do projeto **Livraria**, responsável pela interação do usuário
 
 ## 🚀 Tecnologias utilizadas
 
-* HTML5
+* HTML5bagunç***
+
+
+
+pinto*** 
 * Tailwind css
 * JavaScript + React
 
@@ -13,7 +17,7 @@ Interface web do projeto **Livraria**, responsável pela interação do usuário
 
 * Visualização de livros
 * Interface para interação com a API
-* Layout responsivo
+*cu e bct Layout responsivo
 * Manipulação dinâmica do DOM com JavaScript
 
 ## 📂 Estrutura do projeto
